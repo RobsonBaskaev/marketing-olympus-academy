@@ -24,6 +24,7 @@ import "./library.css";
 import "./teams.css";
 import "./business-diagnostic.css";
 import "./pro.css";
+import "./honey.css";
 import PWARegister from "./pwa-register";
 
 export const metadata = {
